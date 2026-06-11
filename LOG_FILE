@@ -1,0 +1,44 @@
+2026-06-10 11:18:55,331 [INFO] Initiating connection to API: https://api.open-meteo.com/v1/forecast
+2026-06-10 11:18:55,333 [INFO] Targetting Location Coordinates: Lat 5.5267, Lon 7.4896
+2026-06-10 11:18:55,347 [ERROR] Connection error occurred while connecting to the API: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=5.5267&longitude=7.4896&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m&timezone=Africa%2FLagos (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001BE59C63620>: Failed to resolve 'api.open-meteo.com' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10 11:22:43,502 [INFO] Initiating connection to API: https://api.open-meteo.com/v1/forecast
+2026-06-10 11:22:43,503 [INFO] Targetting Location Coordinates: Lat 5.5267, Lon 7.4896
+2026-06-10 11:22:45,827 [INFO] Extraction completed successfully. API response verified and parsed.
+2026-06-10 13:00:00,809 [INFO] === ETL PIPELINE EXECUTION STARTED ===
+2026-06-10 13:00:00,810 [INFO] --- Step 1: Extracting Raw Data ---
+2026-06-10 13:00:00,812 [INFO] Initiating connection to API: https://api.open-meteo.com/v1/forecast
+2026-06-10 13:00:00,813 [INFO] Targetting Location Coordinates: Lat 5.5267, Lon 7.4896
+2026-06-10 13:00:14,031 [ERROR] The API request timed out: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)
+2026-06-10 13:00:14,032 [INFO] --- Step 2: Transforming & Validating Data ---
+2026-06-10 13:00:14,034 [INFO] Starting data transformation and validation process.
+2026-06-10 13:11:50,468 [INFO] === ETL PIPELINE EXECUTION STARTED ===
+2026-06-10 13:11:50,469 [INFO] --- Step 1: Extracting Raw Data ---
+2026-06-10 13:11:50,470 [INFO] Initiating connection to API: https://api.open-meteo.com/v1/forecast
+2026-06-10 13:11:50,470 [INFO] Targetting Location Coordinates: Lat 5.5267, Lon 7.4896
+2026-06-10 13:11:52,108 [INFO] Extraction completed successfully. API response verified and parsed.
+2026-06-10 13:11:52,111 [INFO] --- Step 2: Transforming & Validating Data ---
+2026-06-10 13:11:52,112 [INFO] Starting data transformation and validation process.
+2026-06-10 13:11:52,151 [ERROR] [PIPELINE CRITICAL FAILURE]: "['windspeed'] not in index"
+2026-06-10 13:17:40,936 [INFO] === ETL PIPELINE EXECUTION STARTED ===
+2026-06-10 13:17:40,937 [INFO] --- Step 1: Extracting Raw Data ---
+2026-06-10 13:17:40,938 [INFO] Initiating connection to API: https://api.open-meteo.com/v1/forecast
+2026-06-10 13:17:40,938 [INFO] Targetting Location Coordinates: Lat 5.5267, Lon 7.4896
+2026-06-10 13:17:42,822 [INFO] Extraction completed successfully. API response verified and parsed.
+2026-06-10 13:17:42,825 [INFO] --- Step 2: Transforming & Validating Data ---
+2026-06-10 13:17:42,826 [INFO] Starting data transformation and validation process.
+2026-06-10 13:17:42,876 [ERROR] [PIPELINE CRITICAL FAILURE]: "None of [Index(['location_id', 'location_name'], dtype='object')] are in the [columns]"
+2026-06-10 13:23:26,019 [INFO] === ETL PIPELINE EXECUTION STARTED ===
+2026-06-10 13:23:26,020 [INFO] --- Step 1: Extracting Raw Data ---
+2026-06-10 13:23:26,021 [INFO] Initiating connection to API: https://api.open-meteo.com/v1/forecast
+2026-06-10 13:23:26,021 [INFO] Targetting Location Coordinates: Lat 5.5267, Lon 7.4896
+2026-06-10 13:23:27,597 [INFO] Extraction completed successfully. API response verified and parsed.
+2026-06-10 13:23:27,600 [INFO] --- Step 2: Transforming & Validating Data ---
+2026-06-10 13:23:27,600 [INFO] Starting data transformation and validation process.
+2026-06-10 13:23:27,652 [INFO] Data trnasformation and dimension mapping completed successfully.
+2026-06-10 13:23:27,654 [INFO] --- Step 3: Loading Data Into SQLite ---
+2026-06-10 13:23:27,655 [INFO] Connecting to database at: c:\Users\DELL\Desktop\AICA_Capstone_Project_DE\data\weather_data.db
+2026-06-10 13:23:27,658 [INFO] Initializing database table configurations...
+2026-06-10 13:23:27,685 [INFO] Injecting transformed records into database...
+2026-06-10 13:23:27,701 [INFO] Data load operation executed successfully into all destination targets!
+2026-06-10 13:23:27,703 [INFO] Database connection closed cleanly.
+2026-06-10 13:23:27,703 [INFO] === ETL PIPELINE EXECUTION COMPLETED SUCCESSFULLY ===
